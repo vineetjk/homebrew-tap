@@ -2,10 +2,10 @@ cask "kofra-desktop" do
   version "0.6.0"
   sha256 "72c45e222043077ab94dd8d3a6d96b27aa642aa713c141db7d2f2b5413149220"
 
-  url "https://github.com/vineetjk/kofra/releases/download/v#{version}/kofra-desktop-#{version}-mac-universal.dmg"
+  url "https://github.com/kofrahq/kofra/releases/download/v#{version}/kofra-desktop-#{version}-mac-universal.dmg"
   name "Kofra Desktop"
   desc "Install and update apps from your organisation's Kofra app store"
-  homepage "https://vineetjk.github.io/kofra/"
+  homepage "https://kofrahq.github.io/kofra/"
 
   livecheck do
     url :url
