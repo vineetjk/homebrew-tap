@@ -1,6 +1,6 @@
 cask "kofra-desktop" do
-  version "0.6.0"
-  sha256 "72c45e222043077ab94dd8d3a6d96b27aa642aa713c141db7d2f2b5413149220"
+  version "0.8.0"
+  sha256 "156dfc89cbbd70b25a5dc9d4f7b5d6272cc0183d753e30400226e40877cb7ae8"
 
   url "https://github.com/kofrahq/kofra/releases/download/v#{version}/kofra-desktop-#{version}-mac-universal.dmg"
   name "Kofra Desktop"
